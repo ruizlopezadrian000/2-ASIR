@@ -32,6 +32,6 @@ perro2.descansar()
 perro2.ladrar()
 perro2.cumplir_anos()
 
-print("dfrfgfEstado actual de la protectora")
+print("Estado actual de la protectora")
 for perro in protectora:
     print(f"{perro.nombre} ({perro.edad} años) - Energía: {perro.energia}")
