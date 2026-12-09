@@ -35,7 +35,7 @@ class EquipoRescate:
         print("Equipo preparado para el rescate.")
 
 class PerroRescate(Perro):
-def __init__(self, nombre, edad, especialidad):
+    def __init__(self, nombre, edad, especialidad):
         super().__init__(nombre, edad)
         self.especialidad = especialidad
         self.equipo = EquipoRescate()
