@@ -1,4 +1,4 @@
-from equipo import Equipo
+from ex.equipo import Equipo
 
 portatil1 = Equipo("Portátil HP", "disponible")
 portatil2 = Equipo("Portátil Lenovo", "prestado")
